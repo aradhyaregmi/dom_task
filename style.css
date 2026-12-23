@@ -1,37 +1,108 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Main heading */
+.title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Colour sections */
 .container {
     display: flex;
-    gap: 15px;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 .box {
-    width: 150px;
-    height: 150px;
-    border: 1px solid black;
+    width: 180px;
+    height: 180px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
     background-color: white;
 
     display: flex;
     justify-content: center;
     align-items: center;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    transition: 0.2s;
 }
 
+/* Login link */
+.login {
+    display: inline-block;
+    position: absolute;
+    top: 20px;
+    right: 25px;
 
-.loginContainer {
-    display: none;
-    border: 1px solid black;
-    padding: 20px;
-    width: 250px;
+    text-decoration: none;
+    color: white;
+    background-color: #3751fe;
+    padding: 10px 20px;
+    border-radius: 6px;
 }
 
+.login:hover {
+    background-color: #263dcc;
+}
 
-
+/* Login modal */
 .loginContainer {
     display: none;
-    border: 1px solid black;
-    padding: 20px;
-    width: 250px;
-    margin-top: 20px;
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 320px;
+    padding: 25px;
+
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+.loginContainer h2 {
+    text-align: center;
+    margin-top: 0;
 }
 
 .loginContainer input {
-    margin-bottom: 10px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.loginContainer button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.loginContainer button:hover {
+    opacity: 0.8;
 }
